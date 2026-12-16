@@ -47,6 +47,7 @@ Machine learning models · Deep learning models · Precursors for catastrophic t
 |:---:|---|:---:|:---:|
 | 1 | Introduction | [PDF](Lecture%20Notes/Lecture1_Introduction.pdf) | [PDF](Lecture%20Notes/Lecture1_Notes.pdf) |
 | 2 | Stationarity | [PDF](Lecture%20Notes/Lecture2_Stationarity.pdf) | [PDF](Lecture%20Notes/Lecture2_Notes.pdf) |
+| 3 | Basic Models | [PDF](Lecture%20Notes/Lecture3_TimeSeriesModels.pdf) | [PDF](Lecture%20Notes/Lecture3_Notes.pdf) |
 
 New lectures are added as the course progresses. Check back before each class.
 
