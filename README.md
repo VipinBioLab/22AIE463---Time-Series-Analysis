@@ -51,31 +51,6 @@ Machine learning models · Deep learning models · Precursors for catastrophic t
 
 New lectures and labs are added as the course progresses. Check back before each class.
 
-## Labs
-
-Each lab is a Jupyter notebook of about 2 hours that goes with the lecture of the same number. Run the cells in order; cells marked **Your turn** have a `# TODO` for you to complete.
-
-| Lab | What you will do | Data | Open |
-|:---:|---|---|:---:|
-| 1 | Load and plot a series with a date index; see why order and dependence matter; resample daily → weekly → monthly; read trend, seasonality and noise; measure changing volatility | `yahoo_aapl`, `airline`, `crude_oil_wti`, `nasdaq100_vxn` | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VipinBioLab/22AIE463---Time-Series-Analysis/blob/main/Labs/Lab1_Getting_to_Know_Time_Series_student.ipynb) |
-| 2 | Compute mean, variance, autocovariance and autocorrelation; write your own sample ACF; compare time and ensemble averages; check weak stationarity by simulation; use rolling statistics, logs and differencing | `airline` | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VipinBioLab/22AIE463---Time-Series-Analysis/blob/main/Labs/Lab2_Mean_Autocovariance_Stationarity_student.ipynb) |
-| 3 | Decompose a series by hand and with `seasonal_decompose`; simulate white noise, MA, random walk, trend and AR models; check AR(1)/AR(2) stationarity; plot ACF and PACF and identify a model from them | `nottem`, `airline`, `lynx` | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/VipinBioLab/22AIE463---Time-Series-Analysis/blob/main/Labs/Lab3_Decomposition_Models_ACF_PACF_student.ipynb) |
-
-> **Using Google Colab?** The notebooks read files from `data/`. After opening a lab in Colab, upload the [`Labs/data`](Labs/data) folder through the Files panel on the left so that paths like `data/airline.csv` work.
-
-### Datasets
-
-All datasets are in [`Labs/data`](Labs/data).
-
-| File | Description | Frequency | Source |
-|---|---|:---:|---|
-| `airline.csv` | International airline passengers (thousands), 1949–1960 | Monthly | Box & Jenkins, Series G |
-| `crude_oil_wti.csv` | Crude oil price, WTI (USD per barrel), 1986–2026 | Monthly | FRED |
-| `lynx.csv` | Canadian lynx trappings, 1821–1934 | Annual | R `datasets` |
-| `nasdaq100_vxn.csv` | Nasdaq-100 index and its volatility index (VXN), 2010–2026 | Daily | FRED |
-| `nottem.csv` | Average air temperature at Nottingham Castle (°F), 1920–1939 | Monthly | R `datasets` |
-| `yahoo_aapl.csv` | Apple Inc. closing and adjusted closing share price (USD), 2018–2026 | Daily | Yahoo Finance |
-
 ## Repository structure
 
 ```
@@ -108,7 +83,7 @@ All datasets are in [`Labs/data`](Labs/data).
 
 ## Getting started
 
-The lab component uses Python. You can run the labs in [Google Colab](https://colab.research.google.com/) with nothing to install (use the **Open in Colab** buttons above), or on your own machine:
+The lab component uses Python. You can run the lab notebooks in [Google Colab](https://colab.research.google.com/) or on your own machine:
 
 ```bash
 git clone https://github.com/VipinBioLab/22AIE463---Time-Series-Analysis.git
